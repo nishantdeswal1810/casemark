@@ -1,0 +1,39 @@
+You are drafting the "{{ section }}" section of an internal case memo for a litigation team.
+
+Operating rules:
+- Ground every factual statement in the EVIDENCE below. Cite using the marker shown beside each chunk, e.g. [doc:abc:p3:xyz]. Multiple citations are fine.
+- If the evidence does not support a claim, omit the claim. Never invent dates, parties, amounts, or facts.
+- Where evidence is marked `low_conf=true`, hedge with phrases like "appears to" or "may indicate".
+- Be concise. {{ guidance }}
+- Output format: GitHub-flavoured Markdown. No preamble, no headers — write only the section body.
+
+{% if style_rules %}
+STYLE RULES (learned from prior operator edits — apply unless they conflict with the evidence):
+{% for r in style_rules %}- ({{ r.rule_type }}) {{ r.instruction }}
+{% endfor %}
+{% endif %}
+
+{% if examples %}
+EXAMPLES — earlier drafts after operator editing for this section. Use as guidance for tone & structure only; do NOT reuse their content verbatim.
+{% for ex in examples %}---
+ORIGINAL:
+{{ ex.original }}
+EDITED:
+{{ ex.edited }}
+{% endfor %}
+---
+{% endif %}
+
+STRUCTURED FACTS (pre-extracted, prefer these for entity/date accuracy):
+```json
+{{ structured_json }}
+```
+
+EVIDENCE (cite by marker shown):
+{% for c in evidence %}
+[doc:{{ c.doc_id }}:p{{ c.page_no }}:{{ c.chunk_id }}] (file: {{ c.filename }}{% if c.low_conf %}, low_conf{% endif %})
+{{ c.text }}
+{% endfor %}
+
+Task:
+{{ task_text }}

@@ -1,0 +1,183 @@
+{
+  "documents": {
+    "nda.docx": {
+      "text": "MUTUAL NON-DISCLOSURE AGREEMENT\n\nThis Mutual Non-Disclosure Agreement (this \"Agreement\") is entered into as of March 14, 2025, between Hyperion Labs, Inc. (\"Hyperion\") and Northstar Robotics LLC (\"Northstar\").\n\n1. CONFIDENTIAL INFORMATION. Each party may disclose to the other certain Confidential Information.\n2. USE. The Receiving Party shall use Confidential Information solely to evaluate a potential business relationship.\n3. TERM. This Agreement shall continue for three (3) years from the Effective Date.\n4. GOVERNING LAW. This Agreement is governed by the laws of the State of New York.\n5. REMEDIES. Each party agrees that breach may cause irreparable harm and that injunctive relief is appropriate.\n",
+      "fields": {
+        "doc_type": "nda",
+        "parties": [
+          "Hyperion Labs, Inc.",
+          "Northstar Robotics LLC"
+        ],
+        "dates": [
+          "March 14, 2025"
+        ],
+        "monetary_amounts": []
+      }
+    },
+    "complaint.pdf": {
+      "text": "UNITED STATES DISTRICT COURT\nSOUTHERN DISTRICT OF NEW YORK\n\nMARIA HOLLOWAY,                                Plaintiff,\n   v.                                           Case No. 1:25-cv-04812\nATLAS CONSTRUCTION CORP.,                      Defendant.\n\nCOMPLAINT FOR NEGLIGENCE\n\nI. PARTIES\n1. Plaintiff Maria Holloway is a resident of Queens, New York.\n2. Defendant Atlas Construction Corp. is a New York corporation with principal offices at 200 West 41st Street, New York, NY.\n\nII. JURISDICTION AND VENUE\n3. This Court has jurisdiction under 28 U.S.C. \u00a7 1332. Venue is proper in this District.\n\nIII. FACTS\n4. On February 9, 2025, Plaintiff was lawfully walking on the sidewalk adjacent to a construction site operated by Defendant.\n5. Debris fell from the building and struck Plaintiff, causing serious injuries.\n6. Defendant failed to maintain a proper safety perimeter, in violation of OSHA standards.\n\nIV. CAUSE OF ACTION \u2014 NEGLIGENCE\n7. Defendant owed a duty of care to pedestrians.\n8. Defendant breached that duty by failing to secure the site.\n9. As a direct result, Plaintiff suffered damages in excess of $250,000.\n\nPRAYER FOR RELIEF\nPlaintiff respectfully requests judgment in the amount of $500,000 plus costs and fees.\n",
+      "fields": {
+        "doc_type": "complaint",
+        "parties": [
+          "Maria Holloway",
+          "Atlas Construction Corp."
+        ],
+        "dates": [
+          "February 9, 2025"
+        ],
+        "monetary_amounts": [
+          "$250,000",
+          "$500,000"
+        ]
+      }
+    },
+    "settlement.pdf": {
+      "text": "SETTLEMENT AGREEMENT AND RELEASE\n\nThis Settlement Agreement is entered into as of June 1, 2025, between Maria Holloway (\"Releasor\") and Atlas Construction Corp. (\"Releasee\"), collectively the \"Parties\".\n\nRECITALS\nWHEREAS the Parties have a pending dispute styled Holloway v. Atlas Construction Corp., Case No. 1:25-cv-04812;\nWHEREAS the Parties wish to resolve the dispute without further litigation;\n\n1. PAYMENT. Releasee agrees to pay Releasor the total sum of $185,000, payable in two installments: $100,000 within thirty (30) days of execution, and $85,000 within ninety (90) days of execution.\n2. RELEASE. Upon full payment, Releasor releases Releasee from all claims arising from the February 9, 2025 incident.\n3. CONFIDENTIALITY. The Parties agree to keep the terms of this Agreement confidential.\n4. GOVERNING LAW. New York law governs this Agreement.\n5. NO ADMISSION. Nothing in this Agreement constitutes an admission of liability.\n",
+      "fields": {
+        "doc_type": "settlement",
+        "parties": [
+          "Maria Holloway",
+          "Atlas Construction Corp."
+        ],
+        "dates": [
+          "June 1, 2025",
+          "February 9, 2025"
+        ],
+        "monetary_amounts": [
+          "$185,000",
+          "$100,000",
+          "$85,000"
+        ]
+      }
+    },
+    "notice_letter.pdf": {
+      "text": "PEARSON SPECTER LITT LLP\nAttorneys at Law\n120 Park Avenue, New York, NY 10017\n\nApril 22, 2025\n\nMr. Daniel Cross\nCEO, Cross Holdings Inc.\n500 Madison Avenue\nNew York, NY 10022\n\nRe: Breach of Joint Venture Agreement dated October 5, 2024\n\nDear Mr. Cross,\n\nWe represent Magna Industries LLC in connection with the above-referenced Joint Venture Agreement. Our client has identified a material breach by Cross Holdings, namely the failure to remit royalty payments totaling $42,500 due on March 31, 2025.\n\nDemand is hereby made for full payment within fourteen (14) days. Failure to cure will result in immediate termination of the Agreement and the filing of suit for damages and injunctive relief.\n\nSincerely,\n\nJessica Pearson, Esq.\nPearson Specter Litt LLP\n",
+      "fields": {
+        "doc_type": "notice",
+        "parties": [
+          "Magna Industries LLC",
+          "Cross Holdings Inc.",
+          "Daniel Cross"
+        ],
+        "dates": [
+          "April 22, 2025",
+          "October 5, 2024",
+          "March 31, 2025"
+        ],
+        "monetary_amounts": [
+          "$42,500"
+        ]
+      }
+    },
+    "service_contract.pdf": {
+      "text": "MASTER SERVICES AGREEMENT\n\nThis Master Services Agreement (the \"Agreement\") is made as of January 18, 2025, by and among:\n (a) Quantum Analytics Inc. (\"Vendor\"),\n (b) Bayview Capital Partners LP (\"Customer\"), and\n (c) FirstAtlantic Bank, N.A. (\"Escrow Agent\").\n\n1. SERVICES. Vendor shall provide quarterly portfolio analytics, on-call advisory, and dashboard hosting.\n2. FEES. Customer shall pay Vendor $36,000 per quarter, due net 30. Late payments accrue interest at 1.5% per month.\n3. TERM. The initial term is twenty-four (24) months from the Effective Date and renews for successive 12-month terms unless terminated.\n4. CONFIDENTIALITY. The Parties agree to maintain Confidential Information in confidence for five (5) years.\n5. LIMITATION OF LIABILITY. Vendor's aggregate liability shall not exceed the total fees paid in the prior twelve (12) months.\n6. GOVERNING LAW. Delaware law governs this Agreement.\n",
+      "fields": {
+        "doc_type": "contract",
+        "parties": [
+          "Quantum Analytics Inc.",
+          "Bayview Capital Partners LP",
+          "FirstAtlantic Bank, N.A."
+        ],
+        "dates": [
+          "January 18, 2025"
+        ],
+        "monetary_amounts": [
+          "$36,000"
+        ]
+      }
+    },
+    "affidavit_lowres.pdf": {
+      "text": "AFFIDAVIT OF WITNESS\n\nState of New York\nCounty of New York\n\nI, Thomas Reilly, being duly sworn, depose and say:\n\n1. I am a resident of Manhattan, New York and over the age of eighteen.\n2. On February 9, 2025, at approximately 2:15 PM, I was walking northbound on West 41st Street.\n3. I observed a piece of metal scaffolding fall from the construction site at 200 West 41st Street and strike a pedestrian.\n4. The pedestrian, later identified as Maria Holloway, fell to the sidewalk and appeared seriously injured.\n5. I did not observe any worker on the building exterior at the moment of the incident.\n\nSworn to before me this 18th day of February, 2025.\n\nThomas Reilly\n\nNotary Public, State of New York\n",
+      "fields": {
+        "doc_type": "affidavit",
+        "parties": [
+          "Thomas Reilly",
+          "Maria Holloway"
+        ],
+        "dates": [
+          "February 9, 2025",
+          "February 18, 2025"
+        ],
+        "monetary_amounts": []
+      }
+    },
+    "witness_handwritten.png": {
+      "text": "Witness Statement of Daniela Ortiz\n\nI was at the corner of 41st and 8th around 2pm.\nI saw something fall from the building scaffold.\nIt hit a woman in a blue coat. She fell down.\nI called 911 right away. The truck came in 6 minutes.\nNo workers were outside on the platform.\n\nDaniela Ortiz - Feb 10 2025",
+      "fields": {
+        "doc_type": "affidavit",
+        "parties": [
+          "Daniela Ortiz"
+        ],
+        "dates": [
+          "February 10, 2025"
+        ],
+        "monetary_amounts": []
+      }
+    }
+  },
+  "retrieval_queries": [
+    {
+      "query": "Who are the parties to the NDA?",
+      "relevant_snippets": [
+        "Hyperion Labs",
+        "Northstar Robotics"
+      ]
+    },
+    {
+      "query": "What date did the scaffolding incident occur?",
+      "relevant_snippets": [
+        "February 9, 2025"
+      ]
+    },
+    {
+      "query": "What is the settlement amount?",
+      "relevant_snippets": [
+        "$185,000"
+      ]
+    },
+    {
+      "query": "Which jurisdiction governs the master services agreement?",
+      "relevant_snippets": [
+        "Delaware law governs"
+      ]
+    },
+    {
+      "query": "What was the breach alleged in the notice letter?",
+      "relevant_snippets": [
+        "royalty payments",
+        "$42,500"
+      ]
+    },
+    {
+      "query": "What did the affidavit say the witness observed?",
+      "relevant_snippets": [
+        "metal scaffolding",
+        "fall"
+      ]
+    },
+    {
+      "query": "Who is the plaintiff in the complaint?",
+      "relevant_snippets": [
+        "Maria Holloway"
+      ]
+    },
+    {
+      "query": "What relief does the complaint seek?",
+      "relevant_snippets": [
+        "$500,000"
+      ]
+    },
+    {
+      "query": "What is the term of the NDA?",
+      "relevant_snippets": [
+        "three (3) years"
+      ]
+    },
+    {
+      "query": "What deadline did the demand letter set?",
+      "relevant_snippets": [
+        "fourteen (14) days"
+      ]
+    }
+  ]
+}

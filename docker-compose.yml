@@ -1,0 +1,28 @@
+services:
+  backend:
+    build: ./backend
+    ports:
+      - "8000:8000"
+    environment:
+      GEMINI_API_KEY: ${GEMINI_API_KEY:-}
+      DATABASE_URL: sqlite+aiosqlite:///./data/app.db
+      CHROMA_DIR: ./data/chroma
+      BM25_PATH: ./data/bm25/bm25.pkl
+      UPLOAD_DIR: ./data/uploads
+      CORS_ORIGINS: http://localhost:3000
+    volumes:
+      - backend_data:/app/data
+    restart: unless-stopped
+
+  frontend:
+    build: ./frontend
+    ports:
+      - "3000:3000"
+    environment:
+      NEXT_PUBLIC_API_BASE: http://localhost:8000
+    depends_on:
+      - backend
+    restart: unless-stopped
+
+volumes:
+  backend_data:

@@ -1,0 +1,20 @@
+.env
+.env.local
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.ruff_cache/
+.venv/
+node_modules/
+.next/
+.DS_Store
+
+# data artifacts — keep folders but not contents
+backend/data/uploads/*
+backend/data/chroma/*
+backend/data/bm25/*
+backend/data/app.db*
+!backend/data/uploads/.gitkeep
+!backend/data/chroma/.gitkeep
+!backend/data/bm25/.gitkeep
